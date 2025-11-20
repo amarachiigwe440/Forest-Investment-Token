@@ -1,0 +1,19 @@
+[project]
+name = 'Woodland-Share-Protocol'
+description = ''
+authors = []
+telemetry = true
+cache_dir = './.cache'
+requirements = []
+[contracts.Timber-Fraction-Token]
+path = 'contracts/Timber-Fraction-Token.clar'
+clarity_version = 2
+epoch = 2.5
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
